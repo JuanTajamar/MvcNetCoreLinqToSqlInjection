@@ -1,0 +1,12 @@
+﻿@model Coche
+<h1>@Model.Marca @Model.Modelo</h1>
+
+<h2>Velocidad actual: <span>@Model.Velocidad</span></h2>
+<h2>Velocidad maxima: <span>@Model.VelocidadMaxima</span></h2>
+
+<form method="post">
+    <button name="accion" value="acelerar" class="btn btn-warning">Acelerar</button>
+    <button name="accion" value="frenar" class="btn btn-danger">Frenar</button>
+</form>
+
+<img src="~/images/@Model.Imagen"/>
