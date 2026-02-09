@@ -1,0 +1,16 @@
+﻿<h1>Actualizar doctores</h1>
+<p><a asp-controller="Doctores" asp-action="Index">Back to list</a></p>
+@model Doctor
+<form method="post" class="mt-2">
+    <label>ID Doctor</label>
+    <input type="text" name="IdDoctor" value="@Model.IdDoctor" class="form-control" />
+    <label>Apellido</label>
+    <input type="text" name="Apellido" value="@Model.Apellido" class="form-control" />
+    <label>Especialidad</label>
+    <input type="text" name="Especialidad" value="@Model.Especialidad" class="form-control" />
+    <label>Salario</label>
+    <input type="text" name="Salario" value="@Model.Salario" class="form-control" />
+    <label>ID Hospital</label>
+    <input type="text" name="IdHospital" value="@Model.IdHospital" class="form-control" />
+    <button class="btn btn-info mt-2">Actualizar Doctor</button>
+</form>

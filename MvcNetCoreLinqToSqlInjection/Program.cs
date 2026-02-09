@@ -1,14 +1,27 @@
 using MvcNetCoreLinqToSqlInjection.Models;
+using MvcNetCoreLinqToSqlInjection.Repositories;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
 
+//Coche car = new Coche();
+//car.Marca = "PONIAC";
+//car.Modelo = "FIREBIRD";
+//car.Imagen = "deportivo.jpg";
+//car.Velocidad = 0;
+//car.VelocidadMaxima = 280;
+//builder.Services.AddSingleton<ICoche, Coche>(x => car);
+
 // Resolvemos el servicio Coche para la inyección
 //builder.Services.AddTransient<Coche>();
 //builder.Services.AddSingleton<Coche>();
-builder.Services.AddSingleton<Deportivo>();
+//builder.Services.AddSingleton<Deportivo>();
+//builder.Services.AddSingleton<ICoche, Deportivo>();
+//builder.Services.AddTransient<RepositoryDoctoresOracle>();
+builder.Services.AddTransient<IRepositoryDoctores, RepositoryDoctoresOracle>();
+
 
 var app = builder.Build();
 

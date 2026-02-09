@@ -11,20 +11,28 @@
             this.VelocidadMaxima = 320;
         }
 
-        public string Marca { get => throw new NotImplementedException(); set => throw new NotImplementedException(); }
-        public string Modelo { get => throw new NotImplementedException(); set => throw new NotImplementedException(); }
-        public string Imagen { get => throw new NotImplementedException(); set => throw new NotImplementedException(); }
-        public int Velocidad { get => throw new NotImplementedException(); set => throw new NotImplementedException(); }
-        public int VelocidadMaxima { get => throw new NotImplementedException(); set => throw new NotImplementedException(); }
+        public string Marca { get; set; }
+        public string Modelo { get; set; }
+        public string Imagen { get; set; }
+        public int Velocidad { get; set; }
+        public int VelocidadMaxima { get; set; }
 
         public void Acelerar()
         {
-            throw new NotImplementedException();
+            this.Velocidad += 35;
+            if(this.Velocidad >= this.VelocidadMaxima)
+            {
+                this.Velocidad = this.VelocidadMaxima;
+            }
         }
 
         public void Frenar()
         {
-            throw new NotImplementedException();
+            this.Velocidad -= 15;
+            if(this.Velocidad < 0)
+            {
+                this.Velocidad = 0;
+            }
         }
     }
 }

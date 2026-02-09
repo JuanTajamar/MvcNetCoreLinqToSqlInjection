@@ -5,9 +5,9 @@ namespace MvcNetCoreLinqToSqlInjection.Controllers
 {
     public class CochesController : Controller
     {
-        private Coche car;
+        private ICoche car;
 
-        public CochesController(Coche car)
+        public CochesController(ICoche car)
         {
             this.car = car;
         }
